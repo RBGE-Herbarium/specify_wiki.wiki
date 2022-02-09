@@ -1,1 +1,6 @@
-Welcome to the specify_wiki wiki!
+Welcome to the Specify_forms wiki!
+
+* [Forms](Forms)
+
+* [Reports](Reports)
+
